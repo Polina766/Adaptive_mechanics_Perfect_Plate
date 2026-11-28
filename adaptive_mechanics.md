@@ -300,7 +300,7 @@ private void UpdateRestUI()
 4. Система активирует 40% риск плохого ингредиента.
 5. После окончания `Resting` следующая покупка снова использует стандартные вероятности.
 
-![Фото / видео](images/5_2.png)
+!![Фото](https://github.com/Polina766/Adaptive_mechanics_Perfect_Plate/blob/main/images/5_2.png.png)
 
 ---
 
