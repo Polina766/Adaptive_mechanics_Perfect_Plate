@@ -300,7 +300,7 @@ private void UpdateRestUI()
 4. Система активирует 40% риск плохого ингредиента.
 5. После окончания `Resting` следующая покупка снова использует стандартные вероятности.
 
-!![Фото](https://github.com/Polina766/Adaptive_mechanics_Perfect_Plate/blob/main/images/5_2.png.png)
+![Фото / видео](images/5_2.png)
 
 ---
 
@@ -769,3 +769,4 @@ if (served)
 3. **Сценарий 3.** У обычного клиента показать переходы: Calm → Worried → Angry → Aggressive / Leave.
 4. **Сценарий 4.** Передать клиенту блюда с разным Quality Score и показать соответствующую реакцию NPC.
 
+![Фото / видео](images/5_5.png)
